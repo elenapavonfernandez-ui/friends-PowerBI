@@ -1,181 +1,116 @@
-# Léeme 
-📊 Dashboard Friends
+# 📊 Friends Dashboard: Power BI
 
-**Equipo:**
+> **Team project** · Patricia Merchán & Elena Pavón
 
-Patricia Merchán
+A data analysis project inspired by the world of *Friends*.
+We explored episode, dialogue and audience data using **Power BI** as our main modeling and visualization tool. From several datasets, we built an interactive dashboard to analyze audience behavior, each character's narrative weight and how the show evolved across seasons.
 
-Elena Pavón
+The result combines data cleaning, advanced calculations and visual storytelling, aimed at extracting clear, actionable insights about one of the most iconic TV shows ever.
 
-Bienvenido a un análisis de datos inspirado en el universo de Friends.
-En este proyecto hemos explorado información de episodios, diálogos y audiencia utilizando Power BI como herramienta principal de modelado y visualización. A partir de distintos datasets, hemos construido un dashboard interactivo que permite analizar el comportamiento de la audiencia, el peso narrativo de los personajes y la evolución de la serie a lo largo de sus temporadas.
+---
 
-El resultado es una combinación de limpieza de datos, cálculos avanzados y storytelling visual, orientada a extraer insights claros y accionables sobre una de las series más icónicas de la televisión.
+## 🎯 Main goal
 
-**🎯 Objetivo principal del proyecto**
+Demonstrate technical Power BI skills to:
 
-El propósito principal del proyecto es demostrar la capacidad técnica en Power BI para:
+- Manage and model complex data sources
+- Clean and transform data with calculated columns and DAX measures
+- Design visualizations that tell a clear, engaging and accessible story
+- Apply advanced calculations, such as conditional translations and comparative analysis of episode success
 
-Gestionar y modelar fuentes de datos complejas
+---
 
-Realizar limpieza y transformación de datos mediante columnas calculadas y medidas DAX
+## 🧩 Detailed objectives
 
-Diseñar visualizaciones que cuenten una historia clara, atractiva y accesible
+### 📥 Data import and management
+- Download and store the datasets locally
+- Import them into Power BI Desktop
+- Review data types, column formats and regional settings
+- Model the data and relationships between tables (episodes, quotes, audience, emotions)
+- Add new columns with Power Query
+- Additional transformations: splitting columns by delimiter, text cleaning, value normalization
 
-Aplicar cálculos avanzados, como traducciones condicionales y análisis comparativos de éxito entre episodios
+### 📐 Advanced calculations and transformations
+- Calculated columns to:
+  - Automatically translate episode synopses from English to Spanish when needed
+  - Identify the most and least successful episodes by audience
+- Row-level aggregations based on defined criteria
+- Conditional logic to classify episodes, seasons and settings
+- Dataset preparation to support the dashboard's narrative analysis
 
-**🧩 Objetivos pormenorizados**
+### 📊 Core visualizations
+- **KPIs / big numbers:** average audience, total number of episodes
+- **Bar charts:** comparisons between characters, seasons or categories
+- **Line charts:** audience evolution over time
+- **Histograms:** audience distribution
+- **Pie and donut charts:** proportions between categorical variables
 
-Los objetivos se han dividido en función de los distintos bloques de trabajo del proyecto.
+### 🎨 Custom visuals
+- DAX measures for dynamic metrics
+- Donut charts
+- Custom tooltips
+- Full dashboard design and first draft
+- Images and visual elements
+- Consistent KPI formatting
 
-**📥 Importación y gestión de datos en Power BI**
+### 🎛️ Filters and interactivity
+- Top N filters
+- Season filters
+- Interactive slicers
+- Tooltips to improve the user experience
 
-Descarga y almacenamiento de los datasets en una carpeta local
+### 🎯 Our own angle
+- Our own approach to the analysis
+- Dashboards designed to make insights easy to understand
+- Balance between technical analysis and visual narrative
 
-Importación de los datasets en Power BI Desktop
+---
 
-Revisión del tipo de datos, formato de columnas y configuración regional
+## ⭐ Highlighted insights: the audience pulse
 
-Modelado de datos y relaciones entre tablas (episodios, frases, audiencia, emociones)
+- Average audience and total number of episodes
+- How audience interest evolved across seasons
+- Popularity peaks and the most and least successful episodes
 
-Incorporación de nuevas columnas mediante Power Query
+---
 
-Transformaciones adicionales:
+## 📊 Datasets
 
-División de columnas por separador
+- `friends_episodes_v3`
+- `friends_info`
+- `friends_quotes`
 
-Limpieza de texto
+These datasets were combined and related in Power BI to build a coherent data model for cross-analysis of episodes, audience, dialogue and emotions.
 
-Normalización de valores
+---
 
-**📐 Cálculos avanzados y transformación de datos**
+## 🎨 Design
 
-Creación de columnas calculadas para:
+- Color palette inspired by the show
+- Visual containers and careful layout
+- Clear navigation and intuitive user experience
+- Consistent, on-theme design
 
-Traducir automáticamente la sinopsis de los episodios del inglés al español cuando era necesario
+---
 
-Identificar episodios con mayor y menor éxito en función de la audiencia
+## 🛠️ Technical challenges solved
 
-Agregación de datos a nivel de filas según criterios definidos
+- **Data cleaning:** inconsistent character names
+- **Data modeling:** relationships across multiple tables
+- **Advanced calculations:** classifying settings by keywords, translating synopses, automatically flagging the most and least successful episodes
 
-Uso de lógica condicional para clasificar episodios, temporadas y escenarios
+---
 
-Preparación del dataset para facilitar el análisis narrativo del dashboard
+## 📁 Repository structure
 
-**📊 Visualizaciones iniciales de análisis**
+```
+├── datasets/               # Original Kaggle datasets
+├── imagenes/               # Images used in the dashboard
+└── dashboard friends.pbix  # Power BI file: model, visuals and final dashboard
+```
 
-KPIs / Big Numbers:
+## 🖼️ Screenshots
 
-Audiencia media
+<img width="1413" height="795" alt="Friends dashboard, page 1" src="https://github.com/user-attachments/assets/95646c5f-aeee-42a0-b537-95dd8fadee66" />
 
-Número total de episodios
-
-Gráfico de barras:
-
-Comparación entre personajes, temporadas o categorías
-
-Gráfico de líneas:
-
-Evolución de la audiencia a lo largo del tiempo
-
-Histogramas:
-
-Distribución de la audiencia
-
-Gráficos circulares y donuts:
-
-Proporciones entre variables categóricas
-
-**🎨 Personalización de visualizaciones**
-
-Uso de medidas DAX para métricas dinámicas
-
-Gráficos tipo donut
-
-Tooltips personalizados
-
-Diseño y primer esbozo del dashboard completo
-
-Inserción de imágenes y elementos visuales
-
-Formato y coherencia visual de KPIs
-
-**🎛️ Filtros e interactividad**
-
-Filtros Top N
-
-Filtros por temporada
-
-Segmentadores interactivos
-
-Descripciones emergentes para mejorar la experiencia del usuario
-
-
-**🎯 Personalización del enfoque del proyecto**
-
-Desarrollo de un enfoque propio para el análisis de datos
-
-Creación de dashboards enfocados a facilitar la comprensión de los insights
-
-Equilibrio entre análisis técnico y narrativa visual
-
-⭐ Insights y visualizaciones destacadas
-📈 El pulso de la audiencia
-
-KPIs y tendencias
-
-Visualización de la audiencia media y total de episodios
-
-Análisis de la evolución del interés del público a lo largo de las temporadas
-
-Identificación de picos de popularidad y episodios más y menos exitosos
-
-
-**📊 Datasets utilizados**
-
-Para el desarrollo del proyecto se han utilizado los siguientes datasets:
-
-- friends_episodes_v3
-
-- friends_info
-
-- friends_quote
-
-Estos datasets han sido combinados y relacionados en Power BI para construir un modelo de datos coherente que permita el análisis cruzado de episodios, audiencia, diálogos y emociones.
-
-**🎨 Diseño en Power BI**
-
-Paleta de colores inspirada en la serie
-
-Uso de contenedores visuales y composición cuidada
-
-Navegación clara y experiencia de usuario intuitiva
-
-Diseño coherente y temático alineado con la serie
-
-**🛠️ Desafíos técnicos superados**
-
-Limpieza de datos: inconsistencias en nombres de personajes
-
-Modelado de datos: relaciones entre múltiples tablas
-
-Cálculos avanzados:
-
-Clasificación de escenarios por palabras clave
-
-Traducción de sinopsis
-
-Identificación automática de episodios más y menos exitosos
-
-**📁 Estructura del repositorio**
-
-/data        → Datasets originales obtenidos de Kaggle  
-/images      → Imágenes utilizadas en el proyecto  
-DashboardFriends.pbix → Archivo de Power BI con el modelo, visualizaciones y dashboard final
-
-Imágenes:
-<img width="1413" height="795" alt="image" src="https://github.com/user-attachments/assets/95646c5f-aeee-42a0-b537-95dd8fadee66" />
-
-<img width="1415" height="796" alt="image" src="https://github.com/user-attachments/assets/e9a4644e-896b-4601-9724-3887a7565e40" />
-
-
+<img width="1415" height="796" alt="Friends dashboard, page 2" src="https://github.com/user-attachments/assets/e9a4644e-896b-4601-9724-3887a7565e40" />
